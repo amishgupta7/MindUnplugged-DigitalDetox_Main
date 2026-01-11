@@ -1,6 +1,7 @@
 # MindUnplugged: Digital Detox (2025)
 **Award:** 3rd Place, Congressional App Challenge
   * [Demo Link](https://www.youtube.com/watch?v=Iv9O0UiuJmU)
+  * [Source Code](./MindUnplugged-DigitalDetox/)
 
 ## Project Overview
 MindUnplugged is an AI-powered wellness companion designed to help people build a healthier relationship with their technology. Instead of just tracking screen time, the app uses an **AI Wellness Coach** and **Mood Prediction Engine** to provide proactive, empathetic support. 
